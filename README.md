@@ -168,7 +168,7 @@ Keywords: 0dte options API, should I sell 0dte today, zero days to expiration an
 gamma magnet, intraday dealer hedging flow, time-to-close decay, charm decay, expected
 move, 0dte gamma exposure, SPY SPX QQQ 0dte, same-day iron fly signal.
 
-Run these at full-universe scale with point-in-time history on the **Alpha tier**:
+Run these at full-universe scale with the full point-in-time archive on the **Alpha tier**:
 [flashalpha.com/for-quant-teams](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-0dte-options-analytics)
 
 ---
@@ -257,5 +257,5 @@ MIT — see [LICENSE](LICENSE)
 ## Beyond the basics
 
 This repo computes the math from scratch and against the live API. Production
-workloads (full-universe coverage, point-in-time history, aggregate vanna/charm)
+workloads (full-universe coverage, the full point-in-time archive, aggregate vanna/charm)
 run on the **Alpha tier**: [flashalpha.com/for-quant-teams](https://flashalpha.com/for-quant-teams?utm_source=github&utm_medium=readme&utm_campaign=repo-0dte-options-analytics)
